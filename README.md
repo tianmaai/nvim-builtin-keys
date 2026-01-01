@@ -1,6 +1,7 @@
 # Neovim built-in keys file
 
-Parsing from nvim/runtime/doc/index.txt
+`*.txt` data parsed from nvim/runtime/doc/index.txt, with columns separated by 
+null characters (\0).
 
 - Insert mode
 - Normal mode
@@ -14,3 +15,5 @@ Parsing from nvim/runtime/doc/index.txt
 - Command-line editing
 - (**NONE**) Terminal mode
 - EX commands
+
+`*.lua` files are Lua tables converted from `*.txt` by `to-lua-table.lua`.
